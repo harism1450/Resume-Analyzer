@@ -1,0 +1,20 @@
+
+About the job
+Company Description
+ 
+Celecart is a curated commerce platform that bridges the gap between trusted tastemakers and leading brands. The platform facilitates authentic product discovery, empowers curators to generate income through genuine connections, and provides brands with measurable growth via trusted recommendations. Celecart is a driving force behind seamless affiliate partnerships and transparent performance insights. The company is committed to fostering meaningful connections between creators and audiences.
+
+ Role Description
+ 
+This is a full-time, remote position for a Full Stack Engineer. The role involves designing, building, and maintaining both front-end and back-end components of web applications. Key responsibilities include collaborating with cross-functional teams, developing scalable and efficient code, integrating APIs, and ensuring optimal application performance. The engineer will work across all layers of the application to deliver a seamless user experience.
+
+ Qualifications
+ 
+Proficiency in Back-End Web Development and Front-End Development
+Experience in Software Development and Full-Stack Development
+Strong knowledge of Cascading Style Sheets (CSS) for styling and design
+Ability to develop scalable and maintainable web applications
+Experience using common web development frameworks and tools
+Excellent problem-solving skills and ability to work in a dynamic environment
+Bachelor’s degree in Computer Science, Software Engineering, or a related field
+Familiarity with Agile development methodologies is a plus
